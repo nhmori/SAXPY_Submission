@@ -17,7 +17,6 @@ The manual assembly code strictly utilizes the `xmm` registers to process the fl
 ## Correctness Checks
 The C version serves as the sanity check "answer key." The x86-64 assembly version output matches the C version perfectly for the first 10 elements of all test sizes. 
 
-*(Screenshot attached below)*
 ![Console Output](screenshot.png) 
 
 ## Video Demonstration
