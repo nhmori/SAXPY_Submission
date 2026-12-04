@@ -21,4 +21,4 @@ The C version serves as the sanity check "answer key." The x86-64 assembly versi
 ![Console Output](screenshot.png) 
 
 ## Video Demonstration
-[Insert your YouTube Video Link Here]
+https://youtu.be/TdfugCXTS6g
